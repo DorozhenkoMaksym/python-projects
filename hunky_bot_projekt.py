@@ -6,7 +6,7 @@ from aiogram.dispatcher import FSMContext
 from aiogram.dispatcher.filters.state import State, StatesGroup
 from aiogram.utils import executor
 # from googletrans import Translator
-bot = Bot(token="8194915675:AAHiURroPfYM2E3L-uDIjWmMUFTR3d9X5P8")
+bot = Bot(token="Hier sollten Sie Ihre Aiogram-API einfügen.")
 dp = Dispatcher(bot, storage=MemoryStorage())
 # translator = Translator()
 class Bot_states(StatesGroup):
